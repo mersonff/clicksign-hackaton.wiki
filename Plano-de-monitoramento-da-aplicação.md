@@ -14,6 +14,6 @@
    - Performance da aplicação: Skylight, Cloudwatch
    
  * Opção 2 
-   - Erros: Sentry, Datadog
+   - Erros: Datadog
    - Logs: NewRelic
    - Performance da aplicação: Grafana, Prometheus
