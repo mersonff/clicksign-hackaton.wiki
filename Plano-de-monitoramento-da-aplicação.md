@@ -8,12 +8,12 @@
 
 
 ## Parte 2 - Como vamos monitorar?
-   Opção 1
- - Erros: Sentry
- - Logs: Papertrail
- - Performance da aplicação: Skylight, Cloudwatch
+ * Opção 1
+   - Erros: Sentry
+   - Logs: Papertrail
+   - Performance da aplicação: Skylight, Cloudwatch
    
-   Opção 2 
- - Erros: Sentry, Datadog
- - Logs: NewRelic
- - Performance da aplicação: Grafana, Prometheus
+ * Opção 2 
+   - Erros: Sentry, Datadog
+   - Logs: NewRelic
+   - Performance da aplicação: Grafana, Prometheus
